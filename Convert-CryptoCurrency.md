@@ -34,6 +34,15 @@ Description
 -----------
 Converts the value 100 from ETH (Ether) to GBP (British Pound), example result: 245122.500
 
+### EXAMPLE 3
+```
+Convert-CryptoCurrency -Value 1 -From BTC -To ETH | Format-Currency
+```
+
+Description
+-----------
+Converts 1 BTC to ETH and pipes the result to Format-Currency, which picks up the destination currency (ETH) from the pipeline, example result: Ξ21.4961307
+
 ## PARAMETERS
 
 ### -Value

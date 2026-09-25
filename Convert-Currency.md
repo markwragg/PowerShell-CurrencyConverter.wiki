@@ -34,6 +34,15 @@ Description
 -----------
 Converts the value 100 from USD (US Dollar) to AUD (Australian Dollar), example result: 154.211800
 
+### EXAMPLE 3
+```
+Convert-Currency -Value 100 -From USD -To EUR | Format-Currency
+```
+
+Description
+-----------
+Converts 100 USD to EUR and pipes the result to Format-Currency, which picks up the destination currency (EUR) from the pipeline, example result: €92.15
+
 ## PARAMETERS
 
 ### -Value
