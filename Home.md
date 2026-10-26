@@ -4,6 +4,40 @@ You can optionally provide an API key for ExchangeRate-API, which then enhances 
 
 See the links in the sidebar (to the right) to view the PowerShell `Get-Help` help pages for each of the cmdlets of this module.
 
+## Installation
+
+If you have PowerShell 5.1+ this module can be installed from the PowerShell Gallery, via package management:
+
+```powershell
+Install-Module CurrencyConverter
+```
+
+## Getting started
+
+Once installed, use by calling the cmdlets listed below. See their help pages for a parameters and usage examples. PowerShell should auto-discover the module's cmdlets, but to manually load it you can execute:
+
+```powershell
+Import-Module CurrencyConverter
+```
+
+To perform a simple currency conversion for a Fiat currency, enter:
+
+```powershell
+Convert-Currency -Value 123 -From USD -To GBP
+```
+```plaintext
+91.977309
+```
+
+To perform a simple currency conversion for a Crypto currency, enter:
+
+```powershell
+Convert-CryptoCurrency -Value 123 -From USD -To BTC
+```
+```plaintext
+0.0015330889199046
+```
+
 ## Cmdlets
 
 This module provides the following cmdlets:
