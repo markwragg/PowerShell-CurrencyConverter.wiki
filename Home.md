@@ -10,16 +10,18 @@ This module provides the following cmdlets:
 
 Cmdlet                         | Description
 ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------
-[Add-CurrencyMember](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Add-CurrencyMember)             | Adds a new member to an object that is a currency conversion of one of its existing properties.
-[Convert-Currency](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Convert-Currency)               | Converts a decimal value between two specified currencies using ExchangeRate-API.
+[Add-CurrencyMember](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Add-CurrencyMember)             | Adds a new member to an object that is a currency conversion of one of its existing properties. Supports historical rates via `-Date`.
+[Convert-Currency](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Convert-Currency)               | Converts a decimal value between two specified currencies using ExchangeRate-API. Supports historical rates via `-Date`.
 [Convert-CryptoCurrency](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Convert-CryptoCurrency)        | Converts a decimal value between two specified crypto/non-crypto currencies using CoinBase API.
+[ConvertTo-CurrencyTable](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/ConvertTo-CurrencyTable)        | Converts a decimal value to several currencies at once, returning the results as a single object. Supports historical rates via `-Date`.
 [Format-Currency](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Format-Currency)                | Formats a value as a string with the currency symbol for a specified country or crypto currency (where supported).
 [Get-Currency](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Get-Currency)                   | Returns the list of supported currency codes along with their currency name and country code.
 [Get-CryptoCurrency](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Get-CryptoCurrency)             | Returns the list of supported crypto currency codes along with their currency name and type (crypto or fiat).
-[Get-ExchangeRate](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Get-ExchangeRate)               | Returns all exchange rates for a specified currency, or a specified exchange rate between two currencies.
+[Get-ExchangeRate](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Get-ExchangeRate)               | Returns all exchange rates for a specified currency, or a specified exchange rate between two currencies. Supports historical rates via `-Date`.
 [Get-CryptoExchangeRate](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Get-CryptoExchangeRate)         | Returns all exchange rates for a specified crypto currency, or a specified exchange rate between two crypto/non-crypto currencies.
 [Set-CurrencyDefault](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Set-CurrencyDefault)   | Saves default values for `-From`, `-To` and `-APIKey` so you don't need to specify them on every call.
 [Get-CurrencyDefault](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Get-CurrencyDefault)   | Returns the default values currently saved by `Set-CurrencyDefault`.
+[Watch-ExchangeRate](https://github.com/markwragg/PowerShell-CurrencyConverter/wiki/Watch-ExchangeRate)    | Polls an exchange rate on an interval, until it crosses a specified threshold.
 
 ## Supported Currencies
 
