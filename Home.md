@@ -1,5 +1,7 @@
 This PowerShell module provides PowerShell cmdlets that wrap the open APIs provided by [ExchangeRate-API](https://www.exchangerate-api.com/) and (for Crypto currencies) [CoinBase](https://api.coinbase.com/v2) to allow you to perform currency conversion in a variety of ways. Because these APIs are open, you do not need to specify an API key to use them, which means you can install the module and immediately start converting currencies without needing to sign up on either website.
 
+![Currency Converter banner](https://github.com/markwragg/PowerShell-CurrencyConverter/raw/main/Media/powershell-currencyconverter.jpeg)
+
 You can optionally provide an API key for ExchangeRate-API, which then enhances your access to the API (e.g by giving more recently refreshed exchange rates, or allowing you to query the API more frequently).
 
 As well as basic currency conversion, the module provides a number of additional helper cmdlets built around the APIs to help with various common scenarios, such as adding a converted currency values to an existing set of data (having imported that data into PowerShell objects), monitoring an exchange rate for change, and converting a source currency into multiple target currencies.
